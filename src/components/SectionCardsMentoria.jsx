@@ -65,11 +65,11 @@ export default function SectionCardsMentoria() {
           <p className="text-3xl font-bold text-neutral-900 dark:text-white">Que enseño</p>
           <div className="w-24 h-1 bg-fm-turquesa mx-auto mt-3"></div>
         </div>
-      <div className="grid grid-cols-1 md:grid-cols-3   gap-6 max-w-6xl  mx-auto py-10  items-start md:px-3 px-2  ">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto py-10 items-stretch md:px-3 px-2">
      
     
                {/* CARD 2 */}
-      <div className="bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300  dark:bg-fm-Very-dark-Blue dark:border-neutral-600">
+      <div className="h-full bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300 dark:bg-fm-Very-dark-Blue dark:border-neutral-600">
         <h3 className="text-xl font-semibold text-gray-800 mb-2 dark:text-neutral-300">
           MENTORIA VIP PRESENCIAL
         </h3>
@@ -119,7 +119,7 @@ export default function SectionCardsMentoria() {
         </a>
       </div>
       {/* CARD 1 */}
-      <div className="bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300 dark:bg-fm-Very-dark-Blue dark:border-neutral-600">
+      <div className="h-full bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300 dark:bg-fm-Very-dark-Blue dark:border-neutral-600">
         <h3 className="text-xl font-semibold text-gray-800 mb-2 dark:text-neutral-300">
           MENTORIA PREMIUM
         </h3>
@@ -179,10 +179,23 @@ export default function SectionCardsMentoria() {
       </div>
 */}
       {/* CARD 4- sin comportamiento de expandir */}
-      <div className="bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300 dark:bg-fm-Very-dark-Blue dark:border-neutral-600">
+      <div className="h-full bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300 dark:bg-fm-Very-dark-Blue dark:border-neutral-600">
         <h3 className="text-xl font-semibold text-gray-800 mb-2 dark:text-neutral-300">
           WALLET FRIA Y MINERO
         </h3>
+        <div className="mb-4 flex items-center justify-between gap-2 rounded-xl border border-fm-turquesa/50 bg-fm-turquesa/10 px-3 py-2 dark:border-fm-turquesa/40">
+          <span className="rounded-lg bg-fm-turquesa px-2.5 py-1.5 text-sm font-black text-neutral-950 shadow-sm">
+            10% OFF
+          </span>
+          <span className="flex items-center gap-1.5 text-sm font-bold text-neutral-800 dark:text-neutral-200">
+            <svg className="h-5 w-5 text-fm-turquesa" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              <path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z" />
+              <circle cx="7" cy="18" r="2" />
+              <circle cx="18" cy="18" r="2" />
+            </svg>
+            Envío gratis
+          </span>
+        </div>
       <div className="flex gap-2 items-center justify-around">
           <img
           src={wallet_jade}

@@ -105,6 +105,30 @@ export default function WalletsMineros({ onBack }) {
          
      <div className="flex  flex-col  w-full h-full items-center justify-center">
             <h1 className="text-3xl font-bold my-8 text-center  text-neutral-200 dark:text-fm-turquesa">Mineros y Wallets</h1>
+      <div className="mx-4 mb-8 w-[calc(100%-2rem)] max-w-[760px] overflow-hidden rounded-2xl border border-fm-turquesa/50 bg-neutral-950/90 px-5 py-5 shadow-[0_12px_40px_rgba(45,212,191,0.12)] backdrop-blur-md md:px-8">
+        <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
+          <div className="flex items-center gap-4">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-fm-turquesa text-neutral-950 shadow-lg shadow-fm-turquesa/20">
+              <span className="text-lg font-black">-10%</span>
+            </div>
+            <div>
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-fm-turquesa">Oferta especial</p>
+              <p className="mt-1 text-xl font-black text-white md:text-2xl">10% de descuento</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white">
+            <svg className="h-7 w-7 text-fm-turquesa" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z" />
+              <circle cx="7" cy="18" r="2" />
+              <circle cx="18" cy="18" r="2" />
+            </svg>
+            <div className="text-left">
+              <p className="text-xs text-neutral-400">Envío a tu puerta</p>
+              <p className="font-bold">Envío gratis</p>
+            </div>
+          </div>
+        </div>
+      </div>
       <div className="flex flex-wrap gap-5 lg:gap-9  justify-center ">
 
      
@@ -114,14 +138,16 @@ export default function WalletsMineros({ onBack }) {
             className="bg-white rounded-2xl shadow-xl p-6 flex flex-col border border-neutral-300 hover:scale-105 transition duration-300 dark:bg-fm-Very-dark-Blue dark:border-neutral-600 w-[340px] min-h-[480px] mb-8 relative overflow-hidden"
           >
       {card.price && (
-  <div className="absolute -top-10 -right-5 bg-fm-turquesa_strong rounded-full text-black p-20 text-sm shadow-md">
-    <div className="relative">
-      <div className="absolute flex -right-12 -top-10 pt-4 text-[44px]">
-        <p>{card.price}</p>
-        <span className="text-sm text-neutral-600 self-end">
-          {card.simbol}
-        </span>
-      </div>
+  <div className="absolute right-4 top-4 flex flex-col items-end">
+    <span className="mb-1 rounded-full bg-fm-turquesa px-2 py-1 text-xs font-black text-neutral-950 shadow-md">-10%</span>
+    <div className="rounded-xl border border-fm-turquesa/40 bg-neutral-950/95 px-3 py-2 text-right text-white shadow-lg backdrop-blur">
+      <p className="text-xs text-neutral-400 line-through">
+        {card.price} {card.simbol}
+      </p>
+      <p className="text-2xl font-black text-fm-turquesa">
+        {(Number(card.price) * 0.9).toFixed(0)}
+        <span className="ml-1 text-xs text-white">{card.simbol}</span>
+      </p>
     </div>
   </div>
 )}
