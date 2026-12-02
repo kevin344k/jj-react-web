@@ -458,7 +458,7 @@ export default function Section_calcualdora() {
                 <var>RF =</var> Recompensa Final
               </p>
               <p>
-                <var>NH =</var> Número de Halvins
+                <var>NH =</var> Número de Halving
               </p>
               <p>
                 <var>CP =</var> Costo de Producción
