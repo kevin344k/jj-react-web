@@ -15,7 +15,7 @@ export default function Hero() {
  
       <div className=" relative  text-center w-full   flex flex-col items-center justify-center xl:max-w-[1250px] xl:py-6">
         {showSellUsdtAd && (
-          <div className="absolute right-4 sm:right-6 lg:right-15 z-20 -top-8">
+          <div className="absolute right-4 sm:right-6 lg:right-15 z-20 -top-20">
             <div className="relative">
               <button
                 type="button"
